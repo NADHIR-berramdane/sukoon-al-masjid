@@ -1,0 +1,7 @@
+{
+  "name": "Sukoon Al Masjid",
+  "description": "تطبيق ويب لمحاكاة نظام سكون المسجد: احترام قدسية المسجد عبر التنبيهات الذكية وتحديد الموقع.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
